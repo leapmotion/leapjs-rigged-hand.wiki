@@ -10,8 +10,6 @@ Joint initial rotation does not matter, but when the joints and palm are zeroed,
 
 The hand should be positioned with the `palmPosition` point directly over the origin of the scene in Maya.  This is half way between and slightly below the index and middle finger mcp (metacarpal-proximal) joints.
 
-The hand should be pointing in the negative-Z direction, as it will when being used in Leap-space.
-
 When available, we will provide the finished `fbx` model and a blank/template with bone positions and orientations for custom-hand creation.
 
 ## Exporting
