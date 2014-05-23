@@ -30,4 +30,4 @@ Chosen because Blender is able to export with Rigging, whereas other components 
 
 4 (optional): Confirm that the export worked and you're using the correct file format.  There should be JSON blob describing the material with vertices, faces, etc.  Importantly, `skinIndices` and `skinWeights` should be present and nonzero, or the mesh will not appear.
 
-5: Use the model.  Copy to `src/models/your_model.js`.  Wrap the JSON file contents with a variable definition, .e.g.: `var rigs = {}; rigs.left = {<your json>};`.  Be sure to include the semicolon at the end.
+5: Use the model.  Copy to `src/models/your_model.js`.  Wrap the JSON file contents with a variable definition, .e.g.: `var rigs = {}; rigs.left = {<your json>};`.  Be sure to include the semicolon at the end.  Go to the `/Gruntfile`, search for the word `model`, and replace the path with your own.
