@@ -1,1 +1,1 @@
-Welcome to the leapjs-rigged-hand wiki!
+See [creating rigged hands](https://github.com/leapmotion/leapjs-rigged-hand/wiki/Creating-Rigged-Hands) on the right -->
