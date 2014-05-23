@@ -6,7 +6,7 @@ The bone structure currently should be four bones per finger, with the end bone 
 
 The bones should match exactly the aspect ratio and proportions of Leap data.  Internally, the LeapJS Rigged Hand uses relative rotations between joins to set the joint positions.  If joints are offset, there will be visual discrepancies, such as a pinch appearing with thumb and forefinger in the wrong positions.
 
-Joint initial rotation does not matter, but when the joints and palm are zeroed, they should all point in the positive 'Z' direction with the pads of the hands facing down in the negative 'Y' direction.
+Joint initial rotation does not matter, but when the joints and palm are zeroed, they should all point in the negative 'Z' direction with the pads of the hands facing down in the negative 'Y' direction.
 
 The hand should be positioned with the `palmPosition` point directly over the origin of the scene in Maya.  This is half way between and slightly below the index and middle finger mcp (metacarpal-proximal) joints.
 
