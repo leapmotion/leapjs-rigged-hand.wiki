@@ -10,7 +10,7 @@ Joint initial rotation does not matter, but when the joints and palm are zeroed,
 
 The hand should be positioned with the `palmPosition` point directly over the origin of the scene in Maya.  This is half way between and slightly below the index and middle finger mcp (metacarpal-proximal) joints.
 
-The fingers must be in-order from thumb to index finger, and should be named semantically (e.g., "thumb1", not "mesh234").
+The fingers must be in-order from thumb to index finger, and should be named semantically (e.g., "thumb1", not "mesh234").  (This will help you later in debugging).
 
 When available, we will provide the finished `fbx` model and a blank/template with bone positions and orientations for custom-hand creation.
 
