@@ -2,7 +2,7 @@
 
 Create a mesh in Maya.  It should be Y-up and in units of mm.  
 
-The bone structure currently should be four bones per finger, with the end bone being on the tip of each finger.  This will be changing soon to allow five-bone fingers, to match the latest skeletal bones API.  These metacarpal bones are stationary for now, but may be dynamic in future version of the Leap Motion Software.
+The bone structure currently should be four bones per finger, with the end bone being on the tip of each finger.  This could change in the future to allow five-bone fingers, to match the latest skeletal bones API.  These metacarpal bones are stationary for now, but may be dynamic in future version of the Leap Motion Software.
 
 The bones should match exactly the aspect ratio and proportions of Leap data.  Internally, the LeapJS Rigged Hand uses relative rotations between joins to set the joint positions.  If joints are offset, there will be visual discrepancies, such as a pinch appearing with thumb and forefinger in the wrong positions.
 
