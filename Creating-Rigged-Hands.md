@@ -26,7 +26,10 @@ Chosen because Blender is able to export with Rigging, whereas other components 
 
 2: Import in to blender using `Import -> DAE`.  Make sure that the `import units` box is checked, as it is not by default.  The hand mesh should appear large enough to be immediately visible.  Delete the cube that Blender creates by default.
 
-3: Export from blender using [THREE.js exporter](https://github.com/mrdoob/three.js/tree/master/utils/exporters/blender).  Save this as `untitled.js` in your home directory, as filenames and extensions are ignored and default directories are forgotten. *Anything else will drive you insane*.
+3: Export from blender using [THREE.js exporter](https://github.com/mrdoob/three.js/tree/master/utils/exporters/blender).  Make sure you have the following boxes checked: Skinning, Bones, and Face Materials.  Also scroll to the bottom of the dialog and press "Save Settings" so that you don't have to remember every time. Save this as `untitled.js` in your home directory, as filenames and extensions are ignored and default directories are forgotten. *Anything else will drive you insane*.
+
+![screenshot 2015-09-18 16 58 28](https://cloud.githubusercontent.com/assets/407497/9973372/9f155a26-5e26-11e5-89b5-5b98372e85c3.png)
+
 
 4 (optional): Confirm that the export worked and you're using the correct file format.  There should be JSON blob describing the material with vertices, faces, etc.  Importantly, `skinIndices` and `skinWeights` should be present and nonzero, or the mesh will not appear.
 
